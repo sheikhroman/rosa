@@ -1,0 +1,31 @@
+# Dependency directories (ভারী নোড মডিউলস যা গিটহাবে দরকার নেই)
+node_modules/
+jspm_packages/
+
+# Environment variables & Secrets (আপনার Gemini ও Meta API Keys - মোটেও আপলোড করবেন না)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Debug logs (লগ ফাইল)
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Operating System Files (ওএস এর অপ্রয়োজনীয় ফাইল)
+.DS_Store
+Thumbs.db
+
+# IDEs and editors (কোড এডিটরের কনফিগারেশন)
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
